@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-11-28T11:11:30.660Z",
+  "generated": "2026-11-29T13:42:51.124Z",
   "datasetSchema": 1,
   "countries": {
     "AT": {
@@ -53,6 +53,18 @@
       "checksum": "sha256:fc1169a852fa03d7b73317693bb0f3e76512879152ee4ec51f281d2f97d9a5d9",
       "fetch": {
         "country": "CA"
+      }
+    },
+    "CH": {
+      "name": "Switzerland",
+      "gzFile": "datasets/CH.json.gz",
+      "version": "2026.11.29.1",
+      "changeType": "content",
+      "recordCount": 641852,
+      "uniquePlaces": 40720,
+      "checksum": "sha256:1c5983d51a164c2e7771f3a5d6eb102500cdbbe677010a0c264c8d79d20a27dd",
+      "fetch": {
+        "country": "CH"
       }
     },
     "CZ": {
@@ -110,11 +122,11 @@
       "name": "Finland",
       "file": "datasets/FI.json",
       "gzFile": "datasets/FI.json.gz",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
-      "recordCount": 1176,
+      "recordCount": 1020,
       "uniquePlaces": 641,
-      "checksum": "sha256:769f2661eb6fd3516a1ea8c8e754459070ff9492aabebaa348c2af46ca68ed4d",
+      "checksum": "sha256:ac9f05b3f9bb94ed600139c5f4d2d799cd21c5ba2f420e93ca8bdd122e6546b8",
       "fetch": {
         "country": "FI"
       }
@@ -123,11 +135,11 @@
       "name": "Faroe Islands",
       "file": "datasets/FO.json",
       "gzFile": "datasets/FO.json.gz",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
       "recordCount": 231,
       "uniquePlaces": 194,
-      "checksum": "sha256:828f246261e89d2727027bda657ad3081cf7eee391caec5fa6e1435f3a3a94a2",
+      "checksum": "sha256:ffe7b6ac8b94996d4f93a436059dad59b1e463eceaeb6ac3997917bc124f4c10",
       "fetch": {
         "country": "FO"
       }
@@ -136,11 +148,11 @@
       "name": "France",
       "file": "datasets/FR.json",
       "gzFile": "datasets/FR.json.gz",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
-      "recordCount": 113626,
-      "uniquePlaces": 45678,
-      "checksum": "sha256:479951d9546ea3d99870f609119a7db8f09380a1dc05ce097f90434dbddb058a",
+      "recordCount": 113629,
+      "uniquePlaces": 45681,
+      "checksum": "sha256:94c1d9d59cb0668665aa5bcf3ac963dabc56f8b8079e9e7a7c5abd6e63c3b3ed",
       "fetch": {
         "country": "FR"
       }
@@ -162,11 +174,11 @@
       "name": "Greenland",
       "file": "datasets/GL.json",
       "gzFile": "datasets/GL.json.gz",
-      "version": "2026.11.25.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
       "recordCount": 452,
       "uniquePlaces": 226,
-      "checksum": "sha256:d9ea1383d2673647d748a86d3498dd7be176824a74fcbc8ab1310d9f8eeb65df",
+      "checksum": "sha256:9c79a41c64dd2bcb810a5598472e2aaf931c4dc3f8f55239cdc88e33188f7764",
       "fetch": {
         "country": "GL"
       }
@@ -175,11 +187,11 @@
       "name": "Greece",
       "file": "datasets/GR.json",
       "gzFile": "datasets/GR.json.gz",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
       "recordCount": 3950,
       "uniquePlaces": 899,
-      "checksum": "sha256:dae5db5bb37ed2840f35aff848c4d5d334430a6906100d21d0d54bba1c24f8c1",
+      "checksum": "sha256:82a9ad9100be39a497b2b69cc3b6a2225f62299865f8f56b5c9845e426fd1cc0",
       "fetch": {
         "country": "GR"
       }
@@ -344,11 +356,11 @@
     "US": {
       "name": "United States",
       "gzFile": "datasets/US.json.gz",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
-      "recordCount": 913893,
-      "uniquePlaces": 193604,
-      "checksum": "sha256:466846e66059f758e73d19c3f15d95ae84563fe7e921409446ff66f6b121e3fe",
+      "recordCount": 913894,
+      "uniquePlaces": 193605,
+      "checksum": "sha256:146d662ccf13334decaeb653caaa173de0ac195900caa1e6892df95f89222f18",
       "fetch": {
         "country": "US"
       }

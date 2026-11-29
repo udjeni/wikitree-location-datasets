@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-11-28T11:11:30.660Z",
+  "generated": "2026-11-29T13:42:51.124Z",
   "datasetSchema": 1,
   "countries": {
     "AT": {
@@ -66,11 +66,11 @@
     "FI": {
       "name": "Finland",
       "file": "datasets/FI.json",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
-      "recordCount": 1176,
+      "recordCount": 1020,
       "uniquePlaces": 641,
-      "checksum": "sha256:769f2661eb6fd3516a1ea8c8e754459070ff9492aabebaa348c2af46ca68ed4d",
+      "checksum": "sha256:ac9f05b3f9bb94ed600139c5f4d2d799cd21c5ba2f420e93ca8bdd122e6546b8",
       "fetch": {
         "country": "FI"
       }
@@ -78,11 +78,11 @@
     "FO": {
       "name": "Faroe Islands",
       "file": "datasets/FO.json",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
       "recordCount": 231,
       "uniquePlaces": 194,
-      "checksum": "sha256:828f246261e89d2727027bda657ad3081cf7eee391caec5fa6e1435f3a3a94a2",
+      "checksum": "sha256:ffe7b6ac8b94996d4f93a436059dad59b1e463eceaeb6ac3997917bc124f4c10",
       "fetch": {
         "country": "FO"
       }
@@ -90,11 +90,11 @@
     "FR": {
       "name": "France",
       "file": "datasets/FR.json",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
-      "recordCount": 113626,
-      "uniquePlaces": 45678,
-      "checksum": "sha256:479951d9546ea3d99870f609119a7db8f09380a1dc05ce097f90434dbddb058a",
+      "recordCount": 113629,
+      "uniquePlaces": 45681,
+      "checksum": "sha256:94c1d9d59cb0668665aa5bcf3ac963dabc56f8b8079e9e7a7c5abd6e63c3b3ed",
       "fetch": {
         "country": "FR"
       }
@@ -114,11 +114,11 @@
     "GL": {
       "name": "Greenland",
       "file": "datasets/GL.json",
-      "version": "2026.11.25.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
       "recordCount": 452,
       "uniquePlaces": 226,
-      "checksum": "sha256:d9ea1383d2673647d748a86d3498dd7be176824a74fcbc8ab1310d9f8eeb65df",
+      "checksum": "sha256:9c79a41c64dd2bcb810a5598472e2aaf931c4dc3f8f55239cdc88e33188f7764",
       "fetch": {
         "country": "GL"
       }
@@ -126,11 +126,11 @@
     "GR": {
       "name": "Greece",
       "file": "datasets/GR.json",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
       "recordCount": 3950,
       "uniquePlaces": 899,
-      "checksum": "sha256:dae5db5bb37ed2840f35aff848c4d5d334430a6906100d21d0d54bba1c24f8c1",
+      "checksum": "sha256:82a9ad9100be39a497b2b69cc3b6a2225f62299865f8f56b5c9845e426fd1cc0",
       "fetch": {
         "country": "GR"
       }
