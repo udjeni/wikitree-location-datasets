@@ -1,16 +1,16 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-11-29T13:42:51.124Z",
+  "generated": "2026-11-29T21:05:07.863Z",
   "datasetSchema": 1,
   "countries": {
     "AT": {
       "name": "Austria",
       "file": "datasets/AT.json",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
-      "recordCount": 220979,
-      "uniquePlaces": 17412,
-      "checksum": "sha256:7f08cc3719b0bad94029a1b03a61e64f76d497f5ec2c6f7f13793a687f669055",
+      "recordCount": 221055,
+      "uniquePlaces": 17418,
+      "checksum": "sha256:74f556764b2b122d6b6dcb8072d846202f76d7f39d078e0754c0b50c4c4770e7",
       "fetch": {
         "country": "AT"
       }
@@ -135,14 +135,26 @@
         "country": "GR"
       }
     },
+    "HR": {
+      "name": "Croatia",
+      "file": "datasets/HR.json",
+      "version": "2026.11.29.1",
+      "changeType": "content",
+      "recordCount": 144790,
+      "uniquePlaces": 6804,
+      "checksum": "sha256:6e20ae4c168cb1f7748dce5463646663fda393d96353f82eb35cee952690730e",
+      "fetch": {
+        "country": "HR"
+      }
+    },
     "HU": {
       "name": "Hungary",
       "file": "datasets/HU.json",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
-      "recordCount": 105025,
-      "uniquePlaces": 10154,
-      "checksum": "sha256:d471a7a567aa8d3558b32f0d8561a114fe84db398c5a2f4800c54c1c29820bdc",
+      "recordCount": 105037,
+      "uniquePlaces": 10155,
+      "checksum": "sha256:c24ab1d7eb4e6125d2b839c30d82edb9dd16e6ac5d958ac972f8718aab8e6cd8",
       "fetch": {
         "country": "HU"
       }
@@ -246,11 +258,11 @@
     "SI": {
       "name": "Slovenia",
       "file": "datasets/SI.json",
-      "version": "2026.11.27.1",
+      "version": "2026.11.29.1",
       "changeType": "content",
-      "recordCount": 188588,
-      "uniquePlaces": 6787,
-      "checksum": "sha256:d41033c462de880669aa998517a38816e87dacac201ba909b4accf51f0a92739",
+      "recordCount": 188595,
+      "uniquePlaces": 6794,
+      "checksum": "sha256:e80fde7b69540586cad4329f38b7ffc48ec20b3ec2b5987d8d41f1d641688d84",
       "fetch": {
         "country": "SI"
       }
