@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-11-29T21:05:07.863Z",
+  "generated": "2026-11-30T14:19:51.220Z",
   "datasetSchema": 1,
   "countries": {
     "AT": {
@@ -200,11 +200,11 @@
       "name": "Croatia",
       "file": "datasets/HR.json",
       "gzFile": "datasets/HR.json.gz",
-      "version": "2026.11.29.1",
+      "version": "2026.11.30.1",
       "changeType": "content",
-      "recordCount": 144790,
+      "recordCount": 163992,
       "uniquePlaces": 6804,
-      "checksum": "sha256:6e20ae4c168cb1f7748dce5463646663fda393d96353f82eb35cee952690730e",
+      "checksum": "sha256:343510ea2f6893cc5ddef41ef7849845d9bba7d1d15820eba5508820bc1e604a",
       "fetch": {
         "country": "HR"
       }
@@ -344,11 +344,11 @@
       "name": "Slovenia",
       "file": "datasets/SI.json",
       "gzFile": "datasets/SI.json.gz",
-      "version": "2026.11.29.1",
+      "version": "2026.11.30.1",
       "changeType": "content",
-      "recordCount": 188595,
+      "recordCount": 230380,
       "uniquePlaces": 6794,
-      "checksum": "sha256:e80fde7b69540586cad4329f38b7ffc48ec20b3ec2b5987d8d41f1d641688d84",
+      "checksum": "sha256:3e367fa6edd4370ed71bf82fde8ef03a564ea311603b967e131ad1eb4f3813b5",
       "fetch": {
         "country": "SI"
       }
@@ -369,11 +369,11 @@
     "US": {
       "name": "United States",
       "gzFile": "datasets/US.json.gz",
-      "version": "2026.11.29.1",
+      "version": "2026.11.30.1",
       "changeType": "content",
-      "recordCount": 913894,
-      "uniquePlaces": 193605,
-      "checksum": "sha256:146d662ccf13334decaeb653caaa173de0ac195900caa1e6892df95f89222f18",
+      "recordCount": 913893,
+      "uniquePlaces": 193604,
+      "checksum": "sha256:48c16715db3ae81bdf8484f52e427fb5fa6534d50ec92b784a84e649664d7345",
       "fetch": {
         "country": "US"
       }
