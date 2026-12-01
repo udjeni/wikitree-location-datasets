@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-11-30T14:19:51.220Z",
+  "generated": "2026-12-01T10:40:12.739Z",
   "datasetSchema": 1,
   "countries": {
     "AT": {
@@ -138,11 +138,11 @@
     "HR": {
       "name": "Croatia",
       "file": "datasets/HR.json",
-      "version": "2026.11.30.1",
+      "version": "2026.12.01.1",
       "changeType": "content",
-      "recordCount": 163992,
+      "recordCount": 148341,
       "uniquePlaces": 6804,
-      "checksum": "sha256:343510ea2f6893cc5ddef41ef7849845d9bba7d1d15820eba5508820bc1e604a",
+      "checksum": "sha256:d7797ee1960cb750762c57172551d2e687dc5378c69f97a5269926c9cbfbb432",
       "fetch": {
         "country": "HR"
       }
@@ -193,6 +193,18 @@
       "checksum": "sha256:c07193eb25d1d0c673b3694a47e1e7a17f2eced507377ee2a4747a5bd2b550ed",
       "fetch": {
         "country": "LU"
+      }
+    },
+    "ME": {
+      "name": "Montenegro",
+      "file": "datasets/ME.json",
+      "version": "2026.12.01.1",
+      "changeType": "content",
+      "recordCount": 48291,
+      "uniquePlaces": 1448,
+      "checksum": "sha256:09ac4ef0ca9c0a5ff499c861fe4de7a698b14b7f67050073c0d720f13ec061ca",
+      "fetch": {
+        "country": "ME"
       }
     },
     "NL": {
@@ -258,11 +270,11 @@
     "SI": {
       "name": "Slovenia",
       "file": "datasets/SI.json",
-      "version": "2026.11.30.1",
+      "version": "2026.12.01.1",
       "changeType": "content",
-      "recordCount": 230380,
-      "uniquePlaces": 6794,
-      "checksum": "sha256:3e367fa6edd4370ed71bf82fde8ef03a564ea311603b967e131ad1eb4f3813b5",
+      "recordCount": 191293,
+      "uniquePlaces": 6795,
+      "checksum": "sha256:b4aa9c09d6a312678daf767f8e052c3b3d7d3070778859c4fbd2ac00164d80e4",
       "fetch": {
         "country": "SI"
       }
@@ -270,11 +282,11 @@
     "SK": {
       "name": "Slovakia",
       "file": "datasets/SK.json",
-      "version": "2026.11.27.1",
+      "version": "2026.12.01.1",
       "changeType": "content",
-      "recordCount": 129771,
+      "recordCount": 105872,
       "uniquePlaces": 5115,
-      "checksum": "sha256:54a67a6269b93aaf03d01d9403721d1290d98710d543b3bade7b5f5173c586a1",
+      "checksum": "sha256:a1fe43e498d3512e9372c42ec8a55c681741ca3fbf42acf17e3d9110559117f3",
       "fetch": {
         "country": "SK"
       }
