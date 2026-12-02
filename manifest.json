@@ -1,16 +1,16 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-01T10:40:12.739Z",
+  "generated": "2026-12-02T13:29:03.616Z",
   "datasetSchema": 1,
   "countries": {
     "AT": {
       "name": "Austria",
       "file": "datasets/AT.json",
-      "version": "2026.11.29.1",
+      "version": "2026.12.02.1",
       "changeType": "content",
-      "recordCount": 221055,
+      "recordCount": 222006,
       "uniquePlaces": 17418,
-      "checksum": "sha256:74f556764b2b122d6b6dcb8072d846202f76d7f39d078e0754c0b50c4c4770e7",
+      "checksum": "sha256:dc6c6768e5d63d80c277a4ba1c9cd454b8ebf314b385966eff3086a218cd886d",
       "fetch": {
         "country": "AT"
       }
@@ -54,11 +54,11 @@
     "DK": {
       "name": "Denmark",
       "file": "datasets/DK.json",
-      "version": "2026.11.27.1",
+      "version": "2026.12.02.1",
       "changeType": "content",
-      "recordCount": 8001,
+      "recordCount": 7896,
       "uniquePlaces": 2467,
-      "checksum": "sha256:35eb9f266506519adb41e85a5fd92ff6627476b1da1222c8729ad45848925ea0",
+      "checksum": "sha256:df40a6262b03495a3f9b48d0c067520889ed143e26cfa829d56f5b1f75dc78cd",
       "fetch": {
         "country": "DK"
       }
@@ -138,11 +138,11 @@
     "HR": {
       "name": "Croatia",
       "file": "datasets/HR.json",
-      "version": "2026.12.01.1",
+      "version": "2026.12.02.1",
       "changeType": "content",
-      "recordCount": 148341,
+      "recordCount": 148347,
       "uniquePlaces": 6804,
-      "checksum": "sha256:d7797ee1960cb750762c57172551d2e687dc5378c69f97a5269926c9cbfbb432",
+      "checksum": "sha256:973ef09e03b727515583270bb460dfd789c5acb4dd3c51fd298060d37f9bb553",
       "fetch": {
         "country": "HR"
       }
@@ -150,11 +150,11 @@
     "HU": {
       "name": "Hungary",
       "file": "datasets/HU.json",
-      "version": "2026.11.29.1",
+      "version": "2026.12.02.1",
       "changeType": "content",
-      "recordCount": 105037,
+      "recordCount": 105287,
       "uniquePlaces": 10155,
-      "checksum": "sha256:c24ab1d7eb4e6125d2b839c30d82edb9dd16e6ac5d958ac972f8718aab8e6cd8",
+      "checksum": "sha256:ac5c77c9216e252bfe0a9bb08eddf9be4771b486daf6f287ecbdcf27df14dadc",
       "fetch": {
         "country": "HU"
       }
@@ -186,11 +186,11 @@
     "LU": {
       "name": "Luxembourg",
       "file": "datasets/LU.json",
-      "version": "2026.11.27.1",
+      "version": "2026.12.02.1",
       "changeType": "content",
-      "recordCount": 7939,
+      "recordCount": 11041,
       "uniquePlaces": 612,
-      "checksum": "sha256:c07193eb25d1d0c673b3694a47e1e7a17f2eced507377ee2a4747a5bd2b550ed",
+      "checksum": "sha256:965e38264a87d27e7f5a0ab83741dcf46c7842a1fe5571600cdc082f1cda0385",
       "fetch": {
         "country": "LU"
       }
@@ -210,11 +210,11 @@
     "NL": {
       "name": "Netherlands",
       "file": "datasets/NL.json",
-      "version": "2026.11.27.1",
+      "version": "2026.12.02.1",
       "changeType": "content",
-      "recordCount": 117479,
+      "recordCount": 117638,
       "uniquePlaces": 7976,
-      "checksum": "sha256:a4500d7c3a8364a50755f5131ff33f73109674ed5b5a4c4fc96e8e6f9597a97a",
+      "checksum": "sha256:53673d1831f5f7463413be66accb337f2dde723de7a47669761278b6dff9efc5",
       "fetch": {
         "country": "NL"
       }
@@ -222,11 +222,11 @@
     "NO": {
       "name": "Norway",
       "file": "datasets/NO.json",
-      "version": "2026.11.25.1",
+      "version": "2026.12.02.1",
       "changeType": "content",
-      "recordCount": 16566,
+      "recordCount": 16833,
       "uniquePlaces": 1218,
-      "checksum": "sha256:89aaeca7ec73a766b905c765dc64de5f29c960fe353a72a9896884521444b464",
+      "checksum": "sha256:32d7048e50ec9f774f21d51d5d8864f7a9b3628560ea89040b10344e0392e884",
       "fetch": {
         "country": "NO"
       }
@@ -270,11 +270,11 @@
     "SI": {
       "name": "Slovenia",
       "file": "datasets/SI.json",
-      "version": "2026.12.01.1",
+      "version": "2026.12.02.1",
       "changeType": "content",
       "recordCount": 191293,
       "uniquePlaces": 6795,
-      "checksum": "sha256:b4aa9c09d6a312678daf767f8e052c3b3d7d3070778859c4fbd2ac00164d80e4",
+      "checksum": "sha256:0c5527945ef8e35a0cf1cfbaae35f45660ae8d5e5a87c1b4568bb1ec1ca7341b",
       "fetch": {
         "country": "SI"
       }
