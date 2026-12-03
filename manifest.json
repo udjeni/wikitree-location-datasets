@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-02T13:29:03.616Z",
+  "generated": "2026-12-03T06:38:13.513Z",
   "datasetSchema": 1,
   "countries": {
     "AT": {
@@ -102,11 +102,11 @@
     "GB": {
       "name": "United Kingdom",
       "file": "datasets/GB.json",
-      "version": "2026.11.27.1",
+      "version": "2026.12.03.1",
       "changeType": "content",
-      "recordCount": 185326,
-      "uniquePlaces": 41763,
-      "checksum": "sha256:eff03dc7067fa865114557fdbab688c3831a293fd5f053a4669639ede06418a9",
+      "recordCount": 185328,
+      "uniquePlaces": 41764,
+      "checksum": "sha256:ef584fe76d63754e4db05ac2b64061db24a0a88842912d784d794f764de0454e",
       "fetch": {
         "country": "GB"
       }
