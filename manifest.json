@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-03T06:38:13.513Z",
+  "generated": "2026-12-03T15:02:56.198Z",
   "datasetSchema": 1,
   "countries": {
     "AT": {
@@ -25,6 +25,18 @@
       "checksum": "sha256:db1443e5864191bd1070285312adf3e1c270174babc4945125f182d00e330009",
       "fetch": {
         "country": "AU"
+      }
+    },
+    "BA": {
+      "name": "Bosnia and Herzegovina",
+      "file": "datasets/BA.json",
+      "version": "2026.12.03.1",
+      "changeType": "content",
+      "recordCount": 209326,
+      "uniquePlaces": 6245,
+      "checksum": "sha256:036706040abdb6cfdb0a548aab498c9ed4a1a55ecd342103cfd77c01c9e6aa09",
+      "fetch": {
+        "country": "BA"
       }
     },
     "BE": {
@@ -270,11 +282,11 @@
     "SI": {
       "name": "Slovenia",
       "file": "datasets/SI.json",
-      "version": "2026.12.02.1",
+      "version": "2026.12.03.1",
       "changeType": "content",
-      "recordCount": 191293,
-      "uniquePlaces": 6795,
-      "checksum": "sha256:0c5527945ef8e35a0cf1cfbaae35f45660ae8d5e5a87c1b4568bb1ec1ca7341b",
+      "recordCount": 191299,
+      "uniquePlaces": 6801,
+      "checksum": "sha256:1f947335d3ab4cf0584004b48c1cf2959ae47b64625912b9e0cf49dab969064e",
       "fetch": {
         "country": "SI"
       }
