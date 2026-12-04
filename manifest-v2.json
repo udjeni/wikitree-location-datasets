@@ -1,17 +1,17 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-03T15:02:56.198Z",
+  "generated": "2026-12-04T09:31:22.152Z",
   "datasetSchema": 1,
   "countries": {
     "AT": {
       "name": "Austria",
       "file": "datasets/AT.json",
       "gzFile": "datasets/AT.json.gz",
-      "version": "2026.12.02.1",
+      "version": "2026.12.04.1",
       "changeType": "content",
-      "recordCount": 222006,
-      "uniquePlaces": 17418,
-      "checksum": "sha256:dc6c6768e5d63d80c277a4ba1c9cd454b8ebf314b385966eff3086a218cd886d",
+      "recordCount": 222038,
+      "uniquePlaces": 17422,
+      "checksum": "sha256:520fecadbbca296575aa021130a2a6364761b85938104f60ac2badc41050ea5d",
       "fetch": {
         "country": "AT"
       }
@@ -226,11 +226,11 @@
       "name": "Hungary",
       "file": "datasets/HU.json",
       "gzFile": "datasets/HU.json.gz",
-      "version": "2026.12.02.1",
+      "version": "2026.12.04.1",
       "changeType": "content",
-      "recordCount": 105287,
-      "uniquePlaces": 10155,
-      "checksum": "sha256:ac5c77c9216e252bfe0a9bb08eddf9be4771b486daf6f287ecbdcf27df14dadc",
+      "recordCount": 105317,
+      "uniquePlaces": 10158,
+      "checksum": "sha256:228d3baaae164353ee519775eafacb945d16dea09c4e14500a59f2e34109f799",
       "fetch": {
         "country": "HU"
       }
@@ -353,6 +353,19 @@
         "country": "PT"
       }
     },
+    "RS": {
+      "name": "Serbia",
+      "file": "datasets/RS.json",
+      "gzFile": "datasets/RS.json.gz",
+      "version": "2026.12.04.1",
+      "changeType": "content",
+      "recordCount": 173851,
+      "uniquePlaces": 4767,
+      "checksum": "sha256:5a948b42e0479e8b7810c14e2e80a89434997f532390467d883eaf6d16773457",
+      "fetch": {
+        "country": "RS"
+      }
+    },
     "SE": {
       "name": "Sweden",
       "file": "datasets/SE.json",
@@ -370,11 +383,11 @@
       "name": "Slovenia",
       "file": "datasets/SI.json",
       "gzFile": "datasets/SI.json.gz",
-      "version": "2026.12.03.1",
+      "version": "2026.12.04.1",
       "changeType": "content",
-      "recordCount": 191299,
-      "uniquePlaces": 6801,
-      "checksum": "sha256:1f947335d3ab4cf0584004b48c1cf2959ae47b64625912b9e0cf49dab969064e",
+      "recordCount": 191333,
+      "uniquePlaces": 6817,
+      "checksum": "sha256:f5b00a21331ea5feea02af1c31d99c403e3f27162e44fe3d5ecbd1c44bd3fdfc",
       "fetch": {
         "country": "SI"
       }
@@ -402,6 +415,19 @@
       "checksum": "sha256:48c16715db3ae81bdf8484f52e427fb5fa6534d50ec92b784a84e649664d7345",
       "fetch": {
         "country": "US"
+      }
+    },
+    "XK": {
+      "name": "Kosovo",
+      "file": "datasets/XK.json",
+      "gzFile": "datasets/XK.json.gz",
+      "version": "2026.12.04.1",
+      "changeType": "content",
+      "recordCount": 92879,
+      "uniquePlaces": 1467,
+      "checksum": "sha256:5e0d73636d02f831624383dc8356bfd96cec151c2776ad4c8abbf305784f2638",
+      "fetch": {
+        "country": "XK"
       }
     },
     "ZA": {
