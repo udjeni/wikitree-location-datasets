@@ -1,8 +1,20 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-04T13:05:15.869Z",
+  "generated": "2026-12-07T12:52:29.674Z",
   "datasetSchema": 1,
   "countries": {
+    "AD": {
+      "name": "Andorra",
+      "file": "datasets/AD.json",
+      "version": "2026.12.07.2",
+      "changeType": "content",
+      "recordCount": 101,
+      "uniquePlaces": 86,
+      "checksum": "sha256:a6d3ba4e07a1d91633c290d2bf6f5175bcec5fa65c79b22b2d6053517c53eb95",
+      "fetch": {
+        "country": "AD"
+      }
+    },
     "AT": {
       "name": "Austria",
       "file": "datasets/AT.json",
@@ -63,6 +75,18 @@
         "country": "CA"
       }
     },
+    "CY": {
+      "name": "Cyprus",
+      "file": "datasets/CY.json",
+      "version": "2026.12.07.1",
+      "changeType": "content",
+      "recordCount": 17540,
+      "uniquePlaces": 928,
+      "checksum": "sha256:044b36526c2035f849fbcd81b97feb45726d24272cdf7d7619f82370064cf0f9",
+      "fetch": {
+        "country": "CY"
+      }
+    },
     "DK": {
       "name": "Denmark",
       "file": "datasets/DK.json",
@@ -102,11 +126,11 @@
     "FR": {
       "name": "France",
       "file": "datasets/FR.json",
-      "version": "2026.11.29.1",
+      "version": "2026.12.07.1",
       "changeType": "content",
-      "recordCount": 113629,
+      "recordCount": 113633,
       "uniquePlaces": 45681,
-      "checksum": "sha256:94c1d9d59cb0668665aa5bcf3ac963dabc56f8b8079e9e7a7c5abd6e63c3b3ed",
+      "checksum": "sha256:d94753afc54c9268de59e7f71b0c9213341fc2b4fa67fc461daafe0adaa0fb59",
       "fetch": {
         "country": "FR"
       }
@@ -114,13 +138,25 @@
     "GB": {
       "name": "United Kingdom",
       "file": "datasets/GB.json",
-      "version": "2026.12.03.1",
+      "version": "2026.12.07.1",
       "changeType": "content",
-      "recordCount": 185328,
-      "uniquePlaces": 41764,
-      "checksum": "sha256:ef584fe76d63754e4db05ac2b64061db24a0a88842912d784d794f764de0454e",
+      "recordCount": 185343,
+      "uniquePlaces": 41769,
+      "checksum": "sha256:777ce8787cb816bd5e8f8e84bbaeb2e448b7d9d79fce17caca4b087dda053506",
       "fetch": {
         "country": "GB"
+      }
+    },
+    "GG": {
+      "name": "Guernsey",
+      "file": "datasets/GG.json",
+      "version": "2026.12.07.1",
+      "changeType": "content",
+      "recordCount": 858,
+      "uniquePlaces": 261,
+      "checksum": "sha256:3cbb801ecb28a8ac7998bd8346581bb5d71ee7ea61c11506450f537eecfd03ce",
+      "fetch": {
+        "country": "GG"
       }
     },
     "GL": {
@@ -183,6 +219,18 @@
         "country": "IE"
       }
     },
+    "IM": {
+      "name": "Isle of Man",
+      "file": "datasets/IM.json",
+      "version": "2026.12.07.1",
+      "changeType": "content",
+      "recordCount": 682,
+      "uniquePlaces": 104,
+      "checksum": "sha256:c65d6d6e5fb7af993bb9dc7dae2039c1c8a76449ace8ef591ff2073b8fa93f1d",
+      "fetch": {
+        "country": "IM"
+      }
+    },
     "IS": {
       "name": "Iceland",
       "file": "datasets/IS.json",
@@ -193,6 +241,30 @@
       "checksum": "sha256:f9bda69793340d31659d4da8762ee03a5fd2b448417e4848fa01ef599deb199c",
       "fetch": {
         "country": "IS"
+      }
+    },
+    "JE": {
+      "name": "Jersey",
+      "file": "datasets/JE.json",
+      "version": "2026.12.07.1",
+      "changeType": "content",
+      "recordCount": 411,
+      "uniquePlaces": 104,
+      "checksum": "sha256:111d2288895922fa41b1662a57ebea504a41109aff789594c7c55fec6ac9c0c3",
+      "fetch": {
+        "country": "JE"
+      }
+    },
+    "LI": {
+      "name": "Liechtenstein",
+      "file": "datasets/LI.json",
+      "version": "2026.12.06.1",
+      "changeType": "content",
+      "recordCount": 497,
+      "uniquePlaces": 73,
+      "checksum": "sha256:86e775f5fccdfb471a06bd9104159d8eb321fb3143b3c2f2e0adfefbac79ba5b",
+      "fetch": {
+        "country": "LI"
       }
     },
     "LU": {
@@ -207,6 +279,18 @@
         "country": "LU"
       }
     },
+    "MC": {
+      "name": "Monaco",
+      "file": "datasets/MC.json",
+      "version": "2026.12.07.2",
+      "changeType": "content",
+      "recordCount": 13,
+      "uniquePlaces": 12,
+      "checksum": "sha256:bdb79693b1eee5f2c004765905493ab6f2e3f86b37a7497c0e83fb178bb6d587",
+      "fetch": {
+        "country": "MC"
+      }
+    },
     "ME": {
       "name": "Montenegro",
       "file": "datasets/ME.json",
@@ -217,6 +301,18 @@
       "checksum": "sha256:25291b3236e0df751d8db7efc45bcb17a2906051b20d554817bc149c45e26ed6",
       "fetch": {
         "country": "ME"
+      }
+    },
+    "MT": {
+      "name": "Malta",
+      "file": "datasets/MT.json",
+      "version": "2026.12.06.1",
+      "changeType": "content",
+      "recordCount": 1350,
+      "uniquePlaces": 316,
+      "checksum": "sha256:ae92d290687d180488d88bdb4804866abe5fd08dfa7da768b9b105ab0b09fb61",
+      "fetch": {
+        "country": "MT"
       }
     },
     "NL": {
@@ -330,11 +426,11 @@
     "ZA": {
       "name": "South Africa",
       "file": "datasets/ZA.json",
-      "version": "2026.11.28.1",
+      "version": "2026.12.06.1",
       "changeType": "content",
-      "recordCount": 11340,
+      "recordCount": 11339,
       "uniquePlaces": 795,
-      "checksum": "sha256:2834d20153391d429c555dadc60f5e0b3c8ad7094b2f283db26f96d35d37ea4b",
+      "checksum": "sha256:10125056ea17827e3ba44e5b2c10faf74eab12112797f4b91c3f8632cad0cdee",
       "fetch": {
         "country": "ZA"
       }
