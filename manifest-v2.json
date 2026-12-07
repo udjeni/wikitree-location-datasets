@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-07T16:39:45.423Z",
+  "generated": "2026-12-07T20:58:34.036Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -389,6 +389,19 @@
       "checksum": "sha256:ae92d290687d180488d88bdb4804866abe5fd08dfa7da768b9b105ab0b09fb61",
       "fetch": {
         "country": "MT"
+      }
+    },
+    "MW": {
+      "name": "Malawi",
+      "file": "datasets/MW.json",
+      "gzFile": "datasets/MW.json.gz",
+      "version": "2026.12.07.1",
+      "changeType": "content",
+      "recordCount": 0,
+      "uniquePlaces": 97,
+      "checksum": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "fetch": {
+        "country": "MW"
       }
     },
     "NA": {
