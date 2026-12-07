@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-07T12:52:29.674Z",
+  "generated": "2026-12-07T16:39:45.423Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -391,6 +391,19 @@
         "country": "MT"
       }
     },
+    "NA": {
+      "name": "Namibia",
+      "file": "datasets/NA.json",
+      "gzFile": "datasets/NA.json.gz",
+      "version": "2026.12.07.2",
+      "changeType": "content",
+      "recordCount": 721,
+      "uniquePlaces": 93,
+      "checksum": "sha256:a5fbbfba126b76cae95f14d728abe34a4c67afd94f371ff0e767b488c6c10928",
+      "fetch": {
+        "country": "NA"
+      }
+    },
     "NL": {
       "name": "Netherlands",
       "file": "datasets/NL.json",
@@ -538,11 +551,11 @@
       "name": "South Africa",
       "file": "datasets/ZA.json",
       "gzFile": "datasets/ZA.json.gz",
-      "version": "2026.12.06.1",
+      "version": "2026.12.07.1",
       "changeType": "content",
-      "recordCount": 11339,
-      "uniquePlaces": 795,
-      "checksum": "sha256:10125056ea17827e3ba44e5b2c10faf74eab12112797f4b91c3f8632cad0cdee",
+      "recordCount": 11326,
+      "uniquePlaces": 793,
+      "checksum": "sha256:5a1dc2d0c989aa5be6bf84a4ac0840c53c6d479b3b321ba82f1b497c7025f5e0",
       "fetch": {
         "country": "ZA"
       }
