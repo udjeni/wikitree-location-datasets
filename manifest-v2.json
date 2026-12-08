@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-08T11:26:23.430Z",
+  "generated": "2026-12-08T12:48:25.072Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -14,6 +14,19 @@
       "checksum": "sha256:a6d3ba4e07a1d91633c290d2bf6f5175bcec5fa65c79b22b2d6053517c53eb95",
       "fetch": {
         "country": "AD"
+      }
+    },
+    "AL": {
+      "name": "Albania",
+      "file": "datasets/AL.json",
+      "gzFile": "datasets/AL.json.gz",
+      "version": "2026.12.08.1",
+      "changeType": "content",
+      "recordCount": 41157,
+      "uniquePlaces": 3176,
+      "checksum": "sha256:df6e9048f8c235e119421f5e6a4c29a5c3f61b3201cd4619a621a7578736f816",
+      "fetch": {
+        "country": "AL"
       }
     },
     "AT": {
