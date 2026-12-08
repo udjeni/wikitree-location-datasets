@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-08T15:25:35.559Z",
+  "generated": "2026-12-08T16:45:18.751Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -610,6 +610,19 @@
       "checksum": "sha256:d44bed12b6b268acaa54bc15c9b4e20ec5f86f5e716b060c2a2b92b3c42d3126",
       "fetch": {
         "country": "ZA"
+      }
+    },
+    "ZM": {
+      "name": "Zambia",
+      "file": "datasets/ZM.json",
+      "gzFile": "datasets/ZM.json.gz",
+      "version": "2026.12.08.1",
+      "changeType": "content",
+      "recordCount": 890,
+      "uniquePlaces": 123,
+      "checksum": "sha256:5be894136ec8b89a54f7135858e1c8cc87160c93e3756745bb9f966f26e55b45",
+      "fetch": {
+        "country": "ZM"
       }
     },
     "ZW": {
