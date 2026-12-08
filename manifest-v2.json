@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-07T20:58:34.036Z",
+  "generated": "2026-12-08T11:26:23.430Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -265,11 +265,11 @@
       "name": "Hungary",
       "file": "datasets/HU.json",
       "gzFile": "datasets/HU.json.gz",
-      "version": "2026.12.04.1",
+      "version": "2026.12.08.1",
       "changeType": "content",
-      "recordCount": 105317,
-      "uniquePlaces": 10158,
-      "checksum": "sha256:228d3baaae164353ee519775eafacb945d16dea09c4e14500a59f2e34109f799",
+      "recordCount": 105352,
+      "uniquePlaces": 10160,
+      "checksum": "sha256:954b4e8170f31bedfee211a849c774f79b308b1d813a1a7a7eaef50bd9ec9d97",
       "fetch": {
         "country": "HU"
       }
@@ -395,11 +395,11 @@
       "name": "Malawi",
       "file": "datasets/MW.json",
       "gzFile": "datasets/MW.json.gz",
-      "version": "2026.12.07.1",
+      "version": "2026.12.08.1",
       "changeType": "content",
-      "recordCount": 0,
-      "uniquePlaces": 97,
-      "checksum": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "recordCount": 528,
+      "uniquePlaces": 98,
+      "checksum": "sha256:2dd77bee6bc3a53c413086365d2457b19444a1304c96d87332a88e65bdbf2a70",
       "fetch": {
         "country": "MW"
       }
@@ -481,6 +481,19 @@
       "checksum": "sha256:86e8db4c169d720a65d8cd1ad6ceb9ab79bd7cadcba34cf78d9306c3e466fa81",
       "fetch": {
         "country": "PT"
+      }
+    },
+    "RO": {
+      "name": "Romania",
+      "file": "datasets/RO.json",
+      "gzFile": "datasets/RO.json.gz",
+      "version": "2026.12.08.1",
+      "changeType": "content",
+      "recordCount": 240453,
+      "uniquePlaces": 13897,
+      "checksum": "sha256:6ae4f248d04672f8848bc08cf42927a3f14df1c048e529f633656be38d047326",
+      "fetch": {
+        "country": "RO"
       }
     },
     "RS": {
