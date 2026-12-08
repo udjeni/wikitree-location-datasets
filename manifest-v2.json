@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-08T12:48:25.072Z",
+  "generated": "2026-12-08T15:25:35.559Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -79,6 +79,19 @@
       "checksum": "sha256:a71ae1667a449adfb84c396e96dd8954a3ea0b3014549136d05512a853247e77",
       "fetch": {
         "country": "BE"
+      }
+    },
+    "BW": {
+      "name": "Botswana",
+      "file": "datasets/BW.json",
+      "gzFile": "datasets/BW.json.gz",
+      "version": "2026.12.08.2",
+      "changeType": "content",
+      "recordCount": 312,
+      "uniquePlaces": 111,
+      "checksum": "sha256:6bf0c04909683bda3c61d34b3035f54cd286038936e869d1024cd7a47fcba838",
+      "fetch": {
+        "country": "BW"
       }
     },
     "CA": {
@@ -590,13 +603,26 @@
       "name": "South Africa",
       "file": "datasets/ZA.json",
       "gzFile": "datasets/ZA.json.gz",
-      "version": "2026.12.07.1",
+      "version": "2026.12.08.2",
       "changeType": "content",
-      "recordCount": 11326,
+      "recordCount": 11322,
       "uniquePlaces": 793,
-      "checksum": "sha256:5a1dc2d0c989aa5be6bf84a4ac0840c53c6d479b3b321ba82f1b497c7025f5e0",
+      "checksum": "sha256:d44bed12b6b268acaa54bc15c9b4e20ec5f86f5e716b060c2a2b92b3c42d3126",
       "fetch": {
         "country": "ZA"
+      }
+    },
+    "ZW": {
+      "name": "Zimbabwe",
+      "file": "datasets/ZW.json",
+      "gzFile": "datasets/ZW.json.gz",
+      "version": "2026.12.08.1",
+      "changeType": "content",
+      "recordCount": 1336,
+      "uniquePlaces": 137,
+      "checksum": "sha256:7fe59d3491843b746f8db7403b78d7715ae6a2535c8fef604696ee206a2f2757",
+      "fetch": {
+        "country": "ZW"
       }
     }
   }
