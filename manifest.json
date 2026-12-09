@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-08T16:45:18.751Z",
+  "generated": "2026-12-09T16:23:02.859Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -18,11 +18,11 @@
     "AL": {
       "name": "Albania",
       "file": "datasets/AL.json",
-      "version": "2026.12.08.1",
+      "version": "2026.12.09.1",
       "changeType": "content",
       "recordCount": 41157,
       "uniquePlaces": 3176,
-      "checksum": "sha256:df6e9048f8c235e119421f5e6a4c29a5c3f61b3201cd4619a621a7578736f816",
+      "checksum": "sha256:26c29af21b916554fba74b46adb6de4b9599c6b869df447a8d608c8d2dba6f21",
       "fetch": {
         "country": "AL"
       }
@@ -30,11 +30,11 @@
     "AT": {
       "name": "Austria",
       "file": "datasets/AT.json",
-      "version": "2026.12.04.2",
+      "version": "2026.12.09.1",
       "changeType": "content",
       "recordCount": 222038,
       "uniquePlaces": 17422,
-      "checksum": "sha256:0cb2039246d6f90eb1176e6af3948ced8ec8d558c3a4b1634e9596de36598c22",
+      "checksum": "sha256:8e5963bc7c422374ba9d7eb091292bd8b7730e50f935b37de84dd7188a19e2e8",
       "fetch": {
         "country": "AT"
       }
@@ -73,6 +73,18 @@
       "checksum": "sha256:a71ae1667a449adfb84c396e96dd8954a3ea0b3014549136d05512a853247e77",
       "fetch": {
         "country": "BE"
+      }
+    },
+    "BG": {
+      "name": "Bulgaria",
+      "file": "datasets/BG.json",
+      "version": "2026.12.09.1",
+      "changeType": "content",
+      "recordCount": 120436,
+      "uniquePlaces": 5346,
+      "checksum": "sha256:447e2b34fd5c7b996c7b0670f98723905dc63824c5ff015a0a154ca88ba9aa0f",
+      "fetch": {
+        "country": "BG"
       }
     },
     "BW": {
@@ -210,11 +222,11 @@
     "HR": {
       "name": "Croatia",
       "file": "datasets/HR.json",
-      "version": "2026.12.04.1",
+      "version": "2026.12.09.1",
       "changeType": "content",
       "recordCount": 148347,
       "uniquePlaces": 6804,
-      "checksum": "sha256:3b74700560861ed89ad32a98f2258095638fd61d744b9465747947cffe153e3a",
+      "checksum": "sha256:e12b6c07dd5358ce930ce59b1bbac65e52fe39504b72c4eb9aa6cb118a263671",
       "fetch": {
         "country": "HR"
       }
@@ -222,11 +234,11 @@
     "HU": {
       "name": "Hungary",
       "file": "datasets/HU.json",
-      "version": "2026.12.08.1",
+      "version": "2026.12.09.1",
       "changeType": "content",
       "recordCount": 105352,
       "uniquePlaces": 10160,
-      "checksum": "sha256:954b4e8170f31bedfee211a849c774f79b308b1d813a1a7a7eaef50bd9ec9d97",
+      "checksum": "sha256:951ab3b772b871cbdff1dfbb5b5af888be09ea12d8b9ee444945b16f3461c943",
       "fetch": {
         "country": "HU"
       }
@@ -315,14 +327,26 @@
         "country": "MC"
       }
     },
+    "MD": {
+      "name": "Moldova",
+      "file": "datasets/MD.json",
+      "version": "2026.12.09.2",
+      "changeType": "content",
+      "recordCount": 59178,
+      "uniquePlaces": 1744,
+      "checksum": "sha256:d7faea8179b47015d851635803f8e3693c6a11a46d3149e21e6274e45ba6063d",
+      "fetch": {
+        "country": "MD"
+      }
+    },
     "ME": {
       "name": "Montenegro",
       "file": "datasets/ME.json",
-      "version": "2026.12.04.1",
+      "version": "2026.12.09.1",
       "changeType": "content",
       "recordCount": 48291,
       "uniquePlaces": 1448,
-      "checksum": "sha256:25291b3236e0df751d8db7efc45bcb17a2906051b20d554817bc149c45e26ed6",
+      "checksum": "sha256:a7d57d11b240bccb40db280b3d142c387a5adeea4aaf4002402c433f0113f73c",
       "fetch": {
         "country": "ME"
       }
@@ -426,11 +450,11 @@
     "RS": {
       "name": "Serbia",
       "file": "datasets/RS.json",
-      "version": "2026.12.04.2",
+      "version": "2026.12.09.1",
       "changeType": "content",
-      "recordCount": 173851,
+      "recordCount": 174526,
       "uniquePlaces": 4767,
-      "checksum": "sha256:dab8e5913a0f1a7c027f81e14e86e2002065ed16dc73f8f9c4058059913b92fe",
+      "checksum": "sha256:713a42314dcaedb6027b56fdbaeb4703b14bc92ca5fe23bbaaeae88a4c35135e",
       "fetch": {
         "country": "RS"
       }
@@ -450,11 +474,11 @@
     "SI": {
       "name": "Slovenia",
       "file": "datasets/SI.json",
-      "version": "2026.12.04.2",
+      "version": "2026.12.09.1",
       "changeType": "content",
       "recordCount": 191332,
       "uniquePlaces": 6817,
-      "checksum": "sha256:c3de69b73132ca2ecfed41866ee7eaee62979cc6c69a00fec17897cae09171ff",
+      "checksum": "sha256:59c3482a5c3a8feefc57cef87bfd269a81a9e8465a01fdf0becde1ce913d3668",
       "fetch": {
         "country": "SI"
       }
@@ -474,11 +498,11 @@
     "XK": {
       "name": "Kosovo",
       "file": "datasets/XK.json",
-      "version": "2026.12.04.2",
+      "version": "2026.12.09.1",
       "changeType": "content",
-      "recordCount": 82381,
+      "recordCount": 82409,
       "uniquePlaces": 1467,
-      "checksum": "sha256:b445b4e54c942605490eb1a82bb214033066c85b34fc3c72419e888b96a0f487",
+      "checksum": "sha256:0ccf1a52e1d5c18ca5c0614fd1011bd5eae0879441ed60908be6c3f4d3a8ace9",
       "fetch": {
         "country": "XK"
       }
