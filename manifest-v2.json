@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-14T08:54:34.855Z",
+  "generated": "2026-12-14T11:35:57.531Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -611,6 +611,19 @@
       "checksum": "sha256:a1fe43e498d3512e9372c42ec8a55c681741ca3fbf42acf17e3d9110559117f3",
       "fetch": {
         "country": "SK"
+      }
+    },
+    "SM": {
+      "name": "San Marino",
+      "file": "datasets/SM.json",
+      "gzFile": "datasets/SM.json.gz",
+      "version": "2026.12.14.1",
+      "changeType": "content",
+      "recordCount": 619,
+      "uniquePlaces": 271,
+      "checksum": "sha256:e4bc10fd508b12aa54903486678f55ee2f3141523322e25e2adf4ede7693ac02",
+      "fetch": {
+        "country": "SM"
       }
     },
     "US": {
