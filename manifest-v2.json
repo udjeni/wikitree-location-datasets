@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-14T11:35:57.531Z",
+  "generated": "2026-12-15T15:27:56.976Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -175,13 +175,26 @@
       "name": "Denmark",
       "file": "datasets/DK.json",
       "gzFile": "datasets/DK.json.gz",
-      "version": "2026.12.02.1",
+      "version": "2026.12.15.1",
       "changeType": "content",
-      "recordCount": 7896,
+      "recordCount": 7897,
       "uniquePlaces": 2467,
-      "checksum": "sha256:df40a6262b03495a3f9b48d0c067520889ed143e26cfa829d56f5b1f75dc78cd",
+      "checksum": "sha256:367d57a2d6e1d4358f48f20ff4e45cc5ed5721cd912a081e1c63ad151b7e069a",
       "fetch": {
         "country": "DK"
+      }
+    },
+    "EE": {
+      "name": "Estonia",
+      "file": "datasets/EE.json",
+      "gzFile": "datasets/EE.json.gz",
+      "version": "2026.12.15.1",
+      "changeType": "content",
+      "recordCount": 186820,
+      "uniquePlaces": 6755,
+      "checksum": "sha256:827d5d8aad878ff45c72d3fe8c5b6c604a9e1cdad6655213726cb4c2b540e99a",
+      "fetch": {
+        "country": "EE"
       }
     },
     "ES": {
@@ -524,11 +537,11 @@
     "PL": {
       "name": "Poland",
       "gzFile": "datasets/PL.json.gz",
-      "version": "2026.12.02.1",
+      "version": "2026.12.15.1",
       "changeType": "content",
-      "recordCount": 2305921,
+      "recordCount": 2305922,
       "uniquePlaces": 65029,
-      "checksum": "sha256:a1c77ff8b7e2e89ebb077b2dfb7de51b7d923891faa8c906511bdd04228cac7d",
+      "checksum": "sha256:a21388e95e459d060b6a663a98f1293d981fbcbbb4741858543428ec7921998d",
       "fetch": {
         "subsets": [
           "PL-%"
@@ -578,11 +591,11 @@
       "name": "Sweden",
       "file": "datasets/SE.json",
       "gzFile": "datasets/SE.json.gz",
-      "version": "2026.11.27.1",
+      "version": "2026.12.15.1",
       "changeType": "content",
-      "recordCount": 6336,
+      "recordCount": 6337,
       "uniquePlaces": 2612,
-      "checksum": "sha256:f81c0eef67e374f44eea2d4e8f8c9b0b0caecf71a6887ea75a40fdc7989db4e1",
+      "checksum": "sha256:d95d2b7d92ac05c0469082b049d26de9ab4159ce7adacd459cc4676d223d0c16",
       "fetch": {
         "country": "SE"
       }
