@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-17T10:58:50.423Z",
+  "generated": "2026-12-17T16:54:53.751Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -258,11 +258,11 @@
     "IE": {
       "name": "Ireland",
       "file": "datasets/IE.json",
-      "version": "2026.11.27.1",
+      "version": "2026.12.17.1",
       "changeType": "content",
-      "recordCount": 174360,
+      "recordCount": 174359,
       "uniquePlaces": 65412,
-      "checksum": "sha256:ab6389ed69d8802efd5e8a38f02f93ce8218814a4a5f3943bf78ae4949f639ce",
+      "checksum": "sha256:20d8fd7bb565faaaa46ef00533d09b0c98e245a6ff4f9b705896c036af31a2c0",
       "fetch": {
         "country": "IE"
       }
@@ -546,11 +546,11 @@
     "ZA": {
       "name": "South Africa",
       "file": "datasets/ZA.json",
-      "version": "2026.12.17.1",
+      "version": "2026.12.17.2",
       "changeType": "content",
-      "recordCount": 11542,
-      "uniquePlaces": 792,
-      "checksum": "sha256:f5d4578f4f772045032266746e0f44894e5fbee31869134526616b3b51431049",
+      "recordCount": 11534,
+      "uniquePlaces": 793,
+      "checksum": "sha256:67fcd5ede70d32105aaee96b3ca810a704380e771063034041bd5e1a2ea344fb",
       "fetch": {
         "country": "ZA"
       }
