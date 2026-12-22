@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-17T16:54:53.751Z",
+  "generated": "2026-12-22T11:03:33.415Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -668,11 +668,11 @@
       "name": "South Africa",
       "file": "datasets/ZA.json",
       "gzFile": "datasets/ZA.json.gz",
-      "version": "2026.12.17.2",
+      "version": "2026.12.22.1",
       "changeType": "content",
-      "recordCount": 11534,
-      "uniquePlaces": 793,
-      "checksum": "sha256:67fcd5ede70d32105aaee96b3ca810a704380e771063034041bd5e1a2ea344fb",
+      "recordCount": 11607,
+      "uniquePlaces": 797,
+      "checksum": "sha256:9d89bbbaf3bf005987f5afaf7016b80caa0aa1fcf6bf114838687b0558fc4589",
       "fetch": {
         "country": "ZA"
       }
