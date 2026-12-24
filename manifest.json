@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-22T11:03:33.415Z",
+  "generated": "2026-12-24T13:30:29.473Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -30,11 +30,11 @@
     "AT": {
       "name": "Austria",
       "file": "datasets/AT.json",
-      "version": "2026.12.17.1",
+      "version": "2026.12.24.1",
       "changeType": "content",
-      "recordCount": 224125,
-      "uniquePlaces": 17422,
-      "checksum": "sha256:8f74876a3f53e721c6458ccdd6c57f109ce97ea5b3b082458233cc22d4c5afd5",
+      "recordCount": 224233,
+      "uniquePlaces": 17430,
+      "checksum": "sha256:79708cc7015fd71c785a9c12d9ed58de66b478ede8276c94733c9f0145640449",
       "fetch": {
         "country": "AT"
       }
@@ -126,11 +126,11 @@
     "DK": {
       "name": "Denmark",
       "file": "datasets/DK.json",
-      "version": "2026.12.15.1",
+      "version": "2026.12.24.1",
       "changeType": "content",
-      "recordCount": 7897,
+      "recordCount": 7898,
       "uniquePlaces": 2467,
-      "checksum": "sha256:367d57a2d6e1d4358f48f20ff4e45cc5ed5721cd912a081e1c63ad151b7e069a",
+      "checksum": "sha256:b34f8ab30c1026f0fa6645235bcda65b10a5cf99b98107e798ecd49d9dff9e59",
       "fetch": {
         "country": "DK"
       }
@@ -138,11 +138,11 @@
     "EE": {
       "name": "Estonia",
       "file": "datasets/EE.json",
-      "version": "2026.12.15.1",
+      "version": "2026.12.24.1",
       "changeType": "content",
-      "recordCount": 186820,
-      "uniquePlaces": 6755,
-      "checksum": "sha256:827d5d8aad878ff45c72d3fe8c5b6c604a9e1cdad6655213726cb4c2b540e99a",
+      "recordCount": 109036,
+      "uniquePlaces": 6756,
+      "checksum": "sha256:f49139314f063e7dd45abdf943798b7677777f272d5c4949b26558fbb86ec6d6",
       "fetch": {
         "country": "EE"
       }
@@ -174,11 +174,11 @@
     "FR": {
       "name": "France",
       "file": "datasets/FR.json",
-      "version": "2026.12.17.1",
+      "version": "2026.12.24.1",
       "changeType": "content",
-      "recordCount": 113633,
-      "uniquePlaces": 45681,
-      "checksum": "sha256:aa2ee76934056a88e3f5b3fef8cd02e1e755074f28927a31c642ee1433f50429",
+      "recordCount": 113641,
+      "uniquePlaces": 45684,
+      "checksum": "sha256:c2476b4a407443d264af8fcd4fc9726a85265bc1ff2a7ceb723e83e0f5db2309",
       "fetch": {
         "country": "FR"
       }
@@ -325,6 +325,18 @@
       "checksum": "sha256:965e38264a87d27e7f5a0ab83741dcf46c7842a1fe5571600cdc082f1cda0385",
       "fetch": {
         "country": "LU"
+      }
+    },
+    "LV": {
+      "name": "Latvia",
+      "file": "datasets/LV.json",
+      "version": "2026.12.24.1",
+      "changeType": "content",
+      "recordCount": 201997,
+      "uniquePlaces": 12588,
+      "checksum": "sha256:91ab0db4e07329ff1f06a460fd4061907d0020e6711429ced3a7228ee7bf3af7",
+      "fetch": {
+        "country": "LV"
       }
     },
     "MC": {
@@ -486,11 +498,11 @@
     "SE": {
       "name": "Sweden",
       "file": "datasets/SE.json",
-      "version": "2026.12.15.1",
+      "version": "2026.12.24.1",
       "changeType": "content",
-      "recordCount": 6337,
+      "recordCount": 6338,
       "uniquePlaces": 2612,
-      "checksum": "sha256:d95d2b7d92ac05c0469082b049d26de9ab4159ce7adacd459cc4676d223d0c16",
+      "checksum": "sha256:ca95f0491cd3c428cab49cca33a08d9e48ed9dbdac20cd1c2eef4c228125ba12",
       "fetch": {
         "country": "SE"
       }
