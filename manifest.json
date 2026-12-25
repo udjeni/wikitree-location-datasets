@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-24T13:30:29.473Z",
+  "generated": "2026-12-25T07:21:07.464Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -30,11 +30,11 @@
     "AT": {
       "name": "Austria",
       "file": "datasets/AT.json",
-      "version": "2026.12.24.1",
+      "version": "2026.12.25.1",
       "changeType": "content",
-      "recordCount": 224233,
-      "uniquePlaces": 17430,
-      "checksum": "sha256:79708cc7015fd71c785a9c12d9ed58de66b478ede8276c94733c9f0145640449",
+      "recordCount": 224250,
+      "uniquePlaces": 17431,
+      "checksum": "sha256:ca581caf12ebf774913f1999fd65075b15fcc6e1ba931117d64040acdaadaaee",
       "fetch": {
         "country": "AT"
       }
@@ -246,11 +246,11 @@
     "HU": {
       "name": "Hungary",
       "file": "datasets/HU.json",
-      "version": "2026.12.17.1",
+      "version": "2026.12.25.1",
       "changeType": "content",
-      "recordCount": 126964,
-      "uniquePlaces": 10160,
-      "checksum": "sha256:0a3f8abdf1fbe2cfbb2183b09b559e1f6ea826e4a5b4d721bceb00a145eedec8",
+      "recordCount": 127081,
+      "uniquePlaces": 10166,
+      "checksum": "sha256:0cbc6b4426ddfd8884e1987e7ea99fbda76d5b3fe81a224f00db4921c035671d",
       "fetch": {
         "country": "HU"
       }
@@ -354,11 +354,11 @@
     "MD": {
       "name": "Moldova",
       "file": "datasets/MD.json",
-      "version": "2026.12.17.1",
+      "version": "2026.12.25.1",
       "changeType": "content",
-      "recordCount": 59178,
-      "uniquePlaces": 1744,
-      "checksum": "sha256:9917ffe104537bd3cb4893c85a3cb86febb10f4058d4c0f89834054202d6d663",
+      "recordCount": 59197,
+      "uniquePlaces": 1746,
+      "checksum": "sha256:b7e10426e9a838b5b5d5083329ed2b26ed0b0a20def22a8ff43d352e8a374896",
       "fetch": {
         "country": "MD"
       }
@@ -474,11 +474,11 @@
     "RO": {
       "name": "Romania",
       "file": "datasets/RO.json",
-      "version": "2026.12.17.1",
+      "version": "2026.12.25.1",
       "changeType": "content",
-      "recordCount": 253987,
-      "uniquePlaces": 13897,
-      "checksum": "sha256:0d65066bbdd6c94b17565f7b195a6b283a87b7462df57ababd3f0e6025f8ac30",
+      "recordCount": 254007,
+      "uniquePlaces": 13899,
+      "checksum": "sha256:6cc880d9d9dbd7d74a832dbdc6a166050fafb6645a684431c7f2d38811bca35c",
       "fetch": {
         "country": "RO"
       }
