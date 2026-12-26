@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-25T14:43:46.871Z",
+  "generated": "2026-12-26T09:09:16.345Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -674,6 +674,18 @@
       "checksum": "sha256:e4bc10fd508b12aa54903486678f55ee2f3141523322e25e2adf4ede7693ac02",
       "fetch": {
         "country": "SM"
+      }
+    },
+    "TR": {
+      "name": "Türkiye",
+      "gzFile": "datasets/TR.json.gz",
+      "version": "2026.12.26.1",
+      "changeType": "content",
+      "recordCount": 309373,
+      "uniquePlaces": 39264,
+      "checksum": "sha256:0596611b442cefb9fa63dcefce2bb1daeaaec22a930a0ad048ead490cc11b4c8",
+      "fetch": {
+        "country": "TR"
       }
     },
     "UA": {
