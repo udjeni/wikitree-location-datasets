@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-26T09:09:16.345Z",
+  "generated": "2026-12-27T08:08:09.624Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -107,6 +107,18 @@
         "country": "BW"
       }
     },
+    "BY": {
+      "name": "Belarus",
+      "gzFile": "datasets/BY.json.gz",
+      "version": "2026.12.27.1",
+      "changeType": "content",
+      "recordCount": 1601841,
+      "uniquePlaces": 26170,
+      "checksum": "sha256:415ab03b592ed03571ecf9e507b449448e7f1cd54ffb3ae8aeb24b1a1b9fe08b",
+      "fetch": {
+        "country": "BY"
+      }
+    },
     "CA": {
       "name": "Canada",
       "file": "datasets/CA.json",
@@ -163,7 +175,7 @@
       "version": "2026.12.24.1",
       "changeType": "content",
       "recordCount": 1262813,
-      "uniquePlaces": 91017,
+      "uniquePlaces": 91019,
       "checksum": "sha256:fd74b9f4576924aebb14adb1c27ad2da75ce349960f35230fbd1d4b0a87d426e",
       "fetch": {
         "subsets": [
@@ -272,6 +284,19 @@
       "checksum": "sha256:3cbb801ecb28a8ac7998bd8346581bb5d71ee7ea61c11506450f537eecfd03ce",
       "fetch": {
         "country": "GG"
+      }
+    },
+    "GI": {
+      "name": "Gibraltar",
+      "file": "datasets/GI.json",
+      "gzFile": "datasets/GI.json.gz",
+      "version": "2026.12.27.1",
+      "changeType": "content",
+      "recordCount": 4,
+      "uniquePlaces": 2,
+      "checksum": "sha256:726fb7bff95da18b3c4dcf8e778827d19f552a23b64ad962dfb6beebddfc2f87",
+      "fetch": {
+        "country": "GI"
       }
     },
     "GL": {
@@ -406,11 +431,11 @@
     "LT": {
       "name": "Lithuania",
       "gzFile": "datasets/LT.json.gz",
-      "version": "2026.12.24.1",
+      "version": "2026.12.27.1",
       "changeType": "content",
-      "recordCount": 468700,
-      "uniquePlaces": 28175,
-      "checksum": "sha256:542165e5fc44f73e23e9d7a5036f0be4691d4ff193fbd7126e3cbee889a41a75",
+      "recordCount": 468711,
+      "uniquePlaces": 28178,
+      "checksum": "sha256:a278d8c2963999bc62ebd4b5aa9ad2ea103115dc15ecfb3341def50689824f7e",
       "fetch": {
         "country": "LT"
       }
@@ -577,7 +602,7 @@
       "version": "2026.12.24.1",
       "changeType": "content",
       "recordCount": 2410665,
-      "uniquePlaces": 65028,
+      "uniquePlaces": 65032,
       "checksum": "sha256:cca7d98caea9377ba840f5bc9d668527ac523e1611a3cc771f2a78b2280b2126",
       "fetch": {
         "subsets": [
@@ -710,6 +735,19 @@
       "checksum": "sha256:e721a22c6368739e2b9433206bbb3a8792fcb119fbdd28b93198ceed289e3d6c",
       "fetch": {
         "country": "US"
+      }
+    },
+    "VA": {
+      "name": "Holy See",
+      "file": "datasets/VA.json",
+      "gzFile": "datasets/VA.json.gz",
+      "version": "2026.12.27.1",
+      "changeType": "content",
+      "recordCount": 1,
+      "uniquePlaces": 1,
+      "checksum": "sha256:7ee87b86b7a4528804fa5de8e7b87b34959b9c108994ac5538614491bfb17203",
+      "fetch": {
+        "country": "VA"
       }
     },
     "XK": {
