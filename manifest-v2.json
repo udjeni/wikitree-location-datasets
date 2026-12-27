@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-27T08:08:09.624Z",
+  "generated": "2026-12-27T18:46:06.696Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -27,6 +27,19 @@
       "checksum": "sha256:41fea20fd05b4c86c6f43086a9dea3491aa9f1d9642ec2ccfe3daab509566588",
       "fetch": {
         "country": "AL"
+      }
+    },
+    "AM": {
+      "name": "Armenia",
+      "file": "datasets/AM.json",
+      "gzFile": "datasets/AM.json.gz",
+      "version": "2026.12.27.1",
+      "changeType": "content",
+      "recordCount": 45002,
+      "uniquePlaces": 1141,
+      "checksum": "sha256:88d8ba517d55eb2a637a6efd2f22f58ec2cded4a99c01ba7e1e284ce0e6700c9",
+      "fetch": {
+        "country": "AM"
       }
     },
     "AT": {
@@ -707,7 +720,7 @@
       "version": "2026.12.26.1",
       "changeType": "content",
       "recordCount": 309373,
-      "uniquePlaces": 39264,
+      "uniquePlaces": 39268,
       "checksum": "sha256:0596611b442cefb9fa63dcefce2bb1daeaaec22a930a0ad048ead490cc11b4c8",
       "fetch": {
         "country": "TR"
