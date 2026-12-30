@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-30T16:48:09.745Z",
+  "generated": "2026-12-30T18:34:14.836Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -445,6 +445,18 @@
       "checksum": "sha256:fbccc00675238779f981b3d15ca2b2925688f68009f72c1edec9330bec783961",
       "fetch": {
         "country": "MW"
+      }
+    },
+    "MX": {
+      "name": "Mexico",
+      "file": "datasets/MX.json",
+      "version": "2026.12.30.1",
+      "changeType": "content",
+      "recordCount": 240796,
+      "uniquePlaces": 84592,
+      "checksum": "sha256:52f3090ed6f069c6f98ab49d21cf5b426d6e7570fd36f6c12e32f4dedba2af61",
+      "fetch": {
+        "country": "MX"
       }
     },
     "NA": {
