@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-27T18:46:06.696Z",
+  "generated": "2026-12-30T06:30:23.429Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -30,11 +30,11 @@
     "AM": {
       "name": "Armenia",
       "file": "datasets/AM.json",
-      "version": "2026.12.27.1",
+      "version": "2026.12.30.1",
       "changeType": "content",
-      "recordCount": 45002,
-      "uniquePlaces": 1141,
-      "checksum": "sha256:88d8ba517d55eb2a637a6efd2f22f58ec2cded4a99c01ba7e1e284ce0e6700c9",
+      "recordCount": 45019,
+      "uniquePlaces": 1145,
+      "checksum": "sha256:14af3d9e665612078bcbbe398e9ce1eae1203e0ae9eea1050adb52b35f723702",
       "fetch": {
         "country": "AM"
       }
@@ -61,6 +61,18 @@
       "checksum": "sha256:db1443e5864191bd1070285312adf3e1c270174babc4945125f182d00e330009",
       "fetch": {
         "country": "AU"
+      }
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "file": "datasets/AZ.json",
+      "version": "2026.12.30.1",
+      "changeType": "content",
+      "recordCount": 151476,
+      "uniquePlaces": 4938,
+      "checksum": "sha256:d0ead8c4d45134b79b3b2cce3bdd15898c6a809733abdcc4c59eb79d911671ce",
+      "fetch": {
+        "country": "AZ"
       }
     },
     "BA": {

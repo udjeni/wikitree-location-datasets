@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2026-12-27T18:46:06.696Z",
+  "generated": "2026-12-30T06:30:23.429Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -33,11 +33,11 @@
       "name": "Armenia",
       "file": "datasets/AM.json",
       "gzFile": "datasets/AM.json.gz",
-      "version": "2026.12.27.1",
+      "version": "2026.12.30.1",
       "changeType": "content",
-      "recordCount": 45002,
-      "uniquePlaces": 1141,
-      "checksum": "sha256:88d8ba517d55eb2a637a6efd2f22f58ec2cded4a99c01ba7e1e284ce0e6700c9",
+      "recordCount": 45019,
+      "uniquePlaces": 1145,
+      "checksum": "sha256:14af3d9e665612078bcbbe398e9ce1eae1203e0ae9eea1050adb52b35f723702",
       "fetch": {
         "country": "AM"
       }
@@ -66,6 +66,19 @@
       "checksum": "sha256:db1443e5864191bd1070285312adf3e1c270174babc4945125f182d00e330009",
       "fetch": {
         "country": "AU"
+      }
+    },
+    "AZ": {
+      "name": "Azerbaijan",
+      "file": "datasets/AZ.json",
+      "gzFile": "datasets/AZ.json.gz",
+      "version": "2026.12.30.1",
+      "changeType": "content",
+      "recordCount": 151476,
+      "uniquePlaces": 4938,
+      "checksum": "sha256:d0ead8c4d45134b79b3b2cce3bdd15898c6a809733abdcc4c59eb79d911671ce",
+      "fetch": {
+        "country": "AZ"
       }
     },
     "BA": {
@@ -188,7 +201,7 @@
       "version": "2026.12.24.1",
       "changeType": "content",
       "recordCount": 1262813,
-      "uniquePlaces": 91019,
+      "uniquePlaces": 91034,
       "checksum": "sha256:fd74b9f4576924aebb14adb1c27ad2da75ce349960f35230fbd1d4b0a87d426e",
       "fetch": {
         "subsets": [
@@ -284,6 +297,18 @@
       "checksum": "sha256:17a1eab5e75aa023d25f64d846b64d76f1af724821758553cc708d5722f3f255",
       "fetch": {
         "country": "GB"
+      }
+    },
+    "GE": {
+      "name": "Georgia",
+      "gzFile": "datasets/GE.json.gz",
+      "version": "2026.12.30.1",
+      "changeType": "content",
+      "recordCount": 232410,
+      "uniquePlaces": 5243,
+      "checksum": "sha256:86c621e535b2d1c4a923e39bac63544d7d4aec1a19301ee89adb0075ae11ce0d",
+      "fetch": {
+        "country": "GE"
       }
     },
     "GG": {
@@ -444,11 +469,11 @@
     "LT": {
       "name": "Lithuania",
       "gzFile": "datasets/LT.json.gz",
-      "version": "2026.12.27.1",
+      "version": "2026.12.29.1",
       "changeType": "content",
-      "recordCount": 468711,
+      "recordCount": 471191,
       "uniquePlaces": 28178,
-      "checksum": "sha256:a278d8c2963999bc62ebd4b5aa9ad2ea103115dc15ecfb3341def50689824f7e",
+      "checksum": "sha256:ad43632d5db575302fa0672daedb37b44cf84495ca10a7e745d9cc167019c095",
       "fetch": {
         "country": "LT"
       }
@@ -612,11 +637,11 @@
     "PL": {
       "name": "Poland",
       "gzFile": "datasets/PL.json.gz",
-      "version": "2026.12.24.1",
+      "version": "2026.12.29.1",
       "changeType": "content",
-      "recordCount": 2410665,
+      "recordCount": 2446245,
       "uniquePlaces": 65032,
-      "checksum": "sha256:cca7d98caea9377ba840f5bc9d668527ac523e1611a3cc771f2a78b2280b2126",
+      "checksum": "sha256:5b904b48ef5d6f3e082a1546a968be4c0c1ab01416378fc27d2b777796c7f699",
       "fetch": {
         "subsets": [
           "PL-%"
@@ -717,11 +742,11 @@
     "TR": {
       "name": "Türkiye",
       "gzFile": "datasets/TR.json.gz",
-      "version": "2026.12.26.1",
+      "version": "2026.12.29.1",
       "changeType": "content",
-      "recordCount": 309373,
-      "uniquePlaces": 39268,
-      "checksum": "sha256:0596611b442cefb9fa63dcefce2bb1daeaaec22a930a0ad048ead490cc11b4c8",
+      "recordCount": 309403,
+      "uniquePlaces": 39271,
+      "checksum": "sha256:2ce37bc66566b5ed609b3c2fc6f02a3a6147603ce0e7600bc54605183161582e",
       "fetch": {
         "country": "TR"
       }
