@@ -1,6 +1,6 @@
 {
   "manifestVersion": 2,
-  "generated": "2027-01-01T10:14:31.664Z",
+  "generated": "2027-01-01T12:17:54.290Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -703,11 +703,11 @@
     "RU": {
       "name": "Russian Federation",
       "gzFile": "datasets/RU.json.gz",
-      "version": "2027.01.01.2",
+      "version": "2027.01.01.3",
       "changeType": "content",
-      "recordCount": 3634426,
+      "recordCount": 4637835,
       "uniquePlaces": 169240,
-      "checksum": "sha256:8588002c4c693cece55259aee34b801d364807500e93c26383e12d24cda84155",
+      "checksum": "sha256:3adc5d82ee8db165301453d407d9a4054837392bc03e87a9a337fd542744ec0d",
       "fetch": {
         "country": "RU"
       }
