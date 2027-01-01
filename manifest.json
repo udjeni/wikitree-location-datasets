@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "generated": "2026-12-30T18:34:14.836Z",
+  "generated": "2027-01-01T10:14:31.664Z",
   "datasetSchema": 1,
   "countries": {
     "AD": {
@@ -390,11 +390,11 @@
     "MD": {
       "name": "Moldova",
       "file": "datasets/MD.json",
-      "version": "2026.12.25.1",
+      "version": "2027.01.01.1",
       "changeType": "content",
       "recordCount": 59197,
       "uniquePlaces": 1746,
-      "checksum": "sha256:b7e10426e9a838b5b5d5083329ed2b26ed0b0a20def22a8ff43d352e8a374896",
+      "checksum": "sha256:09c0e6c3327c9d3899279d2fd532fde3420090a7afbbf0be806f5bdb574712e7",
       "fetch": {
         "country": "MD"
       }
